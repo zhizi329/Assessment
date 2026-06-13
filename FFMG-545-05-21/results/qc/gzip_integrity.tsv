@@ -1,0 +1,4 @@
+label	file	size_bytes	gzip_test
+read_1	/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/raw/ERR12409481_1.fastq.gz	167667452	pass
+read_2	/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/raw/ERR12409481_2.fastq.gz	163328672	pass
+public_assembly	/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna.gz	1484670	pass

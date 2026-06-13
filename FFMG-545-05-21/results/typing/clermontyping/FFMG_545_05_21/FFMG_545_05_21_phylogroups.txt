@@ -1,0 +1,1 @@
+assembly.fna				NA	assembly.fna__mash_screen.tab

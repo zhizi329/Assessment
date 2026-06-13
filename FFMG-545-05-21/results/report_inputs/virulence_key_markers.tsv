@@ -1,0 +1,24 @@
+gene	product	coverage	identity	contig	start	end	database
+kpsD	KpsD	100.00	99.52	FFMG_545-05-21.1:1	16261	17937	ecoli_vf
+kpsM	E. coli kpsM and kpsT genes involved in polysaccharide transport.	100.00	92.79	FFMG_545-05-21.1:1	28981	29757	ecoli_vf
+fyuA	TonB-dependent siderophore receptor subfamily	100.00	100.00	FFMG_545-05-21.1:2	3887	5908	ecoli_vf
+ybtE	yersiniabactin siderophore biosynthetic protein	100.00	99.94	FFMG_545-05-21.1:2	6040	7617	ecoli_vf
+irp1	non-ribosomal peptide synthase (yersiniabactin siderophore biosynthetic protein)	100.00	99.92	FFMG_545-05-21.1:2	9518	19009	ecoli_vf
+irp2	non-ribosomal peptide synthase (yersiniabactin siderophore biosynthetic protein)	100.00	99.92	FFMG_545-05-21.1:2	19097	25222	ecoli_vf
+ybtP	Putative inner membrane ABC-transporter	100.00	99.78	FFMG_545-05-21.1:2	26521	28323	ecoli_vf
+ybtQ	putative ABC transporter protein	100.00	99.56	FFMG_545-05-21.1:2	28283	30112	ecoli_vf
+cnf1	cytotoxic necrotizing factor 2 protein Cnf2	100.00	100.00	FFMG_545-05-21.1:25	18919	21963	ecoli_vf
+hlyA	Hemolysin A	100.00	99.90	FFMG_545-05-21.1:25	26558	29632	ecoli_vf
+papG	P pilus tip adhesin PapG	100.00	99.31	FFMG_545-05-21.1:27	55735	56745	ecoli_vf
+usp	hypothetical protein	100.00	100.00	FFMG_545-05-21.1:3	165593	167374	ecoli_vf
+fimH	minor component of type 1 fimbriae	100.00	100.00	FFMG_545-05-21.1:38	5848	6750	ecoli_vf
+iucA	aerobactin siderophore biosynthesis protein	100.00	99.89	FFMG_545-05-21.1:46	2400	4190	ecoli_vf
+iucB	aerobactin siderophore biosynthesis protein IucB	100.00	100.00	FFMG_545-05-21.1:46	4191	5138	ecoli_vf
+iucC	aerobactin siderophore biosynthesis protein IucC	100.00	100.00	FFMG_545-05-21.1:46	5138	6880	ecoli_vf
+iucD	L-lysine 6-monooxygenase	100.00	100.00	FFMG_545-05-21.1:46	6877	8154	ecoli_vf
+iutA	ferric aerobactin receptor precusor IutA	100.00	100.00	FFMG_545-05-21.1:46	8236	10437	ecoli_vf
+sat	secreted auto transpoter toxin	100.00	99.92	FFMG_545-05-21.1:46	11369	15268	ecoli_vf
+senB	enterotoxin TieB protein	100.00	100.00	FFMG_545-05-21.1:56	8302	9576	ecoli_vf
+papA	major pilin subunit PapA	81.74	100.00	FFMG_545-05-21.1:71	1	461	ecoli_vf
+papC	Outer membrane usher protein PapC	100.00	99.80	FFMG_545-05-21.1:71	1149	3680	ecoli_vf
+chuA	Ferrichrome receptor	100.00	100.00	FFMG_545-05-21.1:8	172148	174130	ecoli_vf

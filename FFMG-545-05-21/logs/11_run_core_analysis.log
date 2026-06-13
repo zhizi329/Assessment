@@ -1,0 +1,333 @@
+[2026-06-09T15:14:12Z] Capturing tool versions
+[2026-06-09T15:14:17Z] Running seqkit stats
+processed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  2 / 3 [===>--] ETA: 0s
+[1A[Jprocessed files:  3 / 3 [======] ETA: 0s
+[1A[Jprocessed files:  3 / 3 [] ETA: 0s. done
+file                                                                                               format  type   num_seqs      sum_len  min_len   avg_len  max_len     Q1     Q2      Q3  sum_gap      N50  N50_num  Q20(%)  Q30(%)  AvgQual  GC(%)   sum_n
+/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/raw/ERR12409481_1.fastq.gz     FASTQ   DNA   1,703,876  247,910,638       35     145.5      151    150    151     151        0      151        1   88.92   80.68    22.89  49.87  71,046
+/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/raw/ERR12409481_2.fastq.gz     FASTQ   DNA   1,703,876  247,397,328       35     145.2      151    150    151     151        0      151        1   90.37   83.61    23.54     50  38,212
+/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna  FASTA   DNA         157    5,283,258      278  33,651.3  368,100  1,010  4,780  19,702        0  172,016       11       0       0        0  50.62       0
+[2026-06-09T15:14:21Z] Completed seqkit stats
+processed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  1 / 3 [=>----] ETA: 0s
+[1A[Jprocessed files:  2 / 3 [===>--] ETA: 0s
+[1A[Jprocessed files:  3 / 3 [======] ETA: 0s
+[1A[Jprocessed files:  3 / 3 [] ETA: 0s. done
+[2026-06-09T15:14:25Z] Running FastQC
+application/gzip
+Started analysis of ERR12409481_1.fastq.gz
+application/gzip
+Started analysis of ERR12409481_2.fastq.gz
+Approx 5% complete for ERR12409481_1.fastq.gz
+Approx 5% complete for ERR12409481_2.fastq.gz
+Approx 10% complete for ERR12409481_1.fastq.gz
+Approx 10% complete for ERR12409481_2.fastq.gz
+Approx 15% complete for ERR12409481_1.fastq.gz
+Approx 15% complete for ERR12409481_2.fastq.gz
+Approx 20% complete for ERR12409481_1.fastq.gz
+Approx 20% complete for ERR12409481_2.fastq.gz
+Approx 25% complete for ERR12409481_2.fastq.gz
+Approx 25% complete for ERR12409481_1.fastq.gz
+Approx 30% complete for ERR12409481_2.fastq.gz
+Approx 30% complete for ERR12409481_1.fastq.gz
+Approx 35% complete for ERR12409481_2.fastq.gz
+Approx 35% complete for ERR12409481_1.fastq.gz
+Approx 40% complete for ERR12409481_2.fastq.gz
+Approx 40% complete for ERR12409481_1.fastq.gz
+Approx 45% complete for ERR12409481_2.fastq.gz
+Approx 45% complete for ERR12409481_1.fastq.gz
+Approx 50% complete for ERR12409481_2.fastq.gz
+Approx 50% complete for ERR12409481_1.fastq.gz
+Approx 55% complete for ERR12409481_2.fastq.gz
+Approx 55% complete for ERR12409481_1.fastq.gz
+Approx 60% complete for ERR12409481_2.fastq.gz
+Approx 60% complete for ERR12409481_1.fastq.gz
+Approx 65% complete for ERR12409481_2.fastq.gz
+Approx 65% complete for ERR12409481_1.fastq.gz
+Approx 70% complete for ERR12409481_2.fastq.gz
+Approx 70% complete for ERR12409481_1.fastq.gz
+Approx 75% complete for ERR12409481_2.fastq.gz
+Approx 75% complete for ERR12409481_1.fastq.gz
+Approx 80% complete for ERR12409481_2.fastq.gz
+Approx 80% complete for ERR12409481_1.fastq.gz
+Approx 85% complete for ERR12409481_2.fastq.gz
+Approx 85% complete for ERR12409481_1.fastq.gz
+Approx 90% complete for ERR12409481_2.fastq.gz
+Approx 90% complete for ERR12409481_1.fastq.gz
+Approx 95% complete for ERR12409481_2.fastq.gz
+Approx 95% complete for ERR12409481_1.fastq.gz
+Analysis complete for ERR12409481_2.fastq.gz
+Analysis complete for ERR12409481_1.fastq.gz
+[2026-06-09T15:15:40Z] Completed FastQC
+[2026-06-09T15:15:40Z] Running MultiQC
+
+/// MultiQC 🔍 v1.35
+
+       file_search | Search path: /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/qc
+            seqkit | Found 1 stats reports
+            fastqc | Found 2 reports
+     write_results | Data        : results/qc/multiqc/multiqc_data
+     write_results | Report      : results/qc/multiqc/multiqc_report.html
+           multiqc | MultiQC complete
+[2026-06-09T15:15:44Z] Completed MultiQC
+[2026-06-09T15:15:45Z] Running QUAST public assembly
+WARNING: Python locale settings can't be changed
+ERROR! QUAST does not support spaces in paths.
+You have specified /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/assembly/quast_public_assembly as an output path.
+Please, use a different directory.
+
+In case you have troubles running QUAST, you can write to alexey.gurevich@helmholtz-hips.de
+or report an issue on our GitHub repository https://github.com/ablab/quast/issues
+Please provide us with quast.log file from the output directory.
+[2026-06-09T15:15:45Z] WARNING: QUAST public assembly failed; see log for details
+[2026-06-09T15:15:45Z] Running MLST
+This is mlst 2.33.1 running on linux with Perl 5.032001
+Checking mlst dependencies:
+Found 'blastn' => /home/zhizi/.micromamba-biom567/envs/biom567-core/bin/blastn
+Found 'any2fasta' => /home/zhizi/.micromamba-biom567/envs/biom567-core/bin/any2fasta
+Excluding 4 schemes: senterica_achtman_2 ecoli abaumannii vcholerae_2
+Running: any2fasta -q \/mnt\/c\/Users\/0329z\/Documents\/Biom567\ Assessment\/FFMG\-545\-05\-21\/data\/assembly\/FFMG_545\-05\-21\.1\.fna > /tmp/kmr2qs1ndd/mlst.fna
+Running:  blastn -query /tmp/kmr2qs1ndd/mlst.fna -out /tmp/kmr2qs1ndd/mlst.bls -db \/home\/zhizi\/\.micromamba\-biom567\/envs\/biom567\-core\/db\/blast\/mlst\.fa -num_threads 1 -ungapped -dust no -word_size 32 -max_target_seqs 100000 -perc_identity 95 -evalue 1E-20 -outfmt '6 sseqid slen length nident qseqid qstart qend qseq sstrand'
+Found exact allele match ecoli_achtman_4.mdh-36
+Found exact allele match klebsiella.infB-123
+Found exact allele match klebsiella.gapA-144
+Found exact allele match salmonella.thrA-700
+Found exact allele match ecoli_achtman_4.adk-53
+Found exact allele match salmonella.aroC-684
+Found exact allele match ecoli_achtman_4.recA-29
+Found exact allele match salmonella.sucA-648
+Found exact allele match salmonella.dnaN-603
+Found exact allele match ecoli_achtman_4.gyrB-47
+Found exact allele match cfreundii.aspC-347
+Found exact allele match salmonella.hemD-554
+Found exact allele match ecoli_achtman_4.fumC-40
+Found exact allele match ecoli_achtman_4.purA-28
+Found exact allele match ecoli_achtman_4.icd-13
+Found exact allele match salmonella.purE-690
+Found exact allele match ecloacae.rplB-123
+I am quite confident this won't be the last time you run mlst.
+Done.
+/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna	ecoli_achtman_4	131	adk(53)	fumC(40)	gyrB(47)	icd(13)	mdh(36)	purA(28)	recA(29)
+[2026-06-09T15:15:49Z] Completed MLST
+This is mlst 2.33.1 running on linux with Perl 5.032001
+Checking mlst dependencies:
+Found 'blastn' => /home/zhizi/.micromamba-biom567/envs/biom567-core/bin/blastn
+Found 'any2fasta' => /home/zhizi/.micromamba-biom567/envs/biom567-core/bin/any2fasta
+Excluding 4 schemes: vcholerae_2 abaumannii senterica_achtman_2 ecoli
+Running: any2fasta -q \/mnt\/c\/Users\/0329z\/Documents\/Biom567\ Assessment\/FFMG\-545\-05\-21\/data\/assembly\/FFMG_545\-05\-21\.1\.fna > /tmp/HB25x9xSNp/mlst.fna
+Running:  blastn -query /tmp/HB25x9xSNp/mlst.fna -out /tmp/HB25x9xSNp/mlst.bls -db \/home\/zhizi\/\.micromamba\-biom567\/envs\/biom567\-core\/db\/blast\/mlst\.fa -num_threads 1 -ungapped -dust no -word_size 32 -max_target_seqs 100000 -perc_identity 95 -evalue 1E-20 -outfmt '6 sseqid slen length nident qseqid qstart qend qseq sstrand'
+Found exact allele match ecoli_achtman_4.mdh-36
+Found exact allele match klebsiella.infB-123
+Found exact allele match klebsiella.gapA-144
+Found exact allele match salmonella.thrA-700
+Found exact allele match ecoli_achtman_4.adk-53
+Found exact allele match salmonella.aroC-684
+Found exact allele match ecoli_achtman_4.recA-29
+Found exact allele match salmonella.sucA-648
+Found exact allele match salmonella.dnaN-603
+Found exact allele match ecoli_achtman_4.gyrB-47
+Found exact allele match cfreundii.aspC-347
+Found exact allele match salmonella.hemD-554
+Found exact allele match ecoli_achtman_4.fumC-40
+Found exact allele match ecoli_achtman_4.purA-28
+Found exact allele match ecoli_achtman_4.icd-13
+Found exact allele match salmonella.purE-690
+Found exact allele match ecloacae.rplB-123
+You can use --label XXX to replace an ugly filename in the output.
+Done.
+[2026-06-09T15:15:52Z] Running ECTyper serotype
+2026-06-09 16:15:53,011 ectyper:46 INFO  Database structure QC is OK at /home/zhizi/.micromamba-biom567/envs/biom567-core/lib/python3.10/site-packages/ectyper/Data/ectyper_alleles_db.json
+2026-06-09 16:15:53,014 ectyper:104 INFO  Starting ectyper v2.0.0 running on O and H antigen allele database v1.0 (11-03-2020) and pathotype database v2024-10-03
+2026-06-09 16:15:53,014 ectyper:110 INFO  Output_directory is /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/typing/ectyper
+2026-06-09 16:15:53,015 ectyper:111 INFO  Command-line arguments Namespace(input=['/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna'], longreads=False, maxdirdepth=0, cores=1, percentIdentityOtype=95, percentIdentityHtype=95, percentCoverageOtype=90, percentCoverageHtype=50, verify=False, output='/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/typing/ectyper', reference='/home/zhizi/.micromamba-biom567/envs/biom567-core/lib/python3.10/site-packages/ectyper/Data/EnteroRef_GTDBSketch_20231003_V2.msh', sequence=False, debug=False, dbpath=None, pathotype=False, percentIdentityPathotype=90, percentCoveragePathotype=50)
+2026-06-09 16:15:53,015 ectyper.speciesIdentification:58 INFO  MASH species id sketch is missing and needs to be downloaded ...
+2026-06-09 16:15:53,016 ectyper.speciesIdentification:26 INFO  Placed lock file at /home/zhizi/.micromamba-biom567/envs/biom567-core/lib/python3.10/site-packages/ectyper/Data/.lock
+2026-06-09 16:15:53,016 ectyper.speciesIdentification:63 INFO  Downloading ~900MB from https://zenodo.org/records/13969103/files/EnteroRef_GTDBSketch_20231003_V2.msh?download=1.
+2026-06-09 16:16:03,144 ectyper.speciesIdentification:73 ERROR Failed to download https://zenodo.org/records/13969103/files/EnteroRef_GTDBSketch_20231003_V2.msh?download=1.
+Error msg HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=10)
+2026-06-09 16:16:03,145 ectyper.speciesIdentification:81 ERROR Something went wrong with the file download from https://zenodo.org/records/13969103/files/EnteroRef_GTDBSketch_20231003_V2.msh?download=1. Trying next mirror ...
+2026-06-09 16:16:03,145 ectyper.speciesIdentification:82 ERROR All mirrors tried but none worked. Check you Internet connection or download manually (see README)...
+2026-06-09 16:16:03,146 ectyper:115 CRITICAL MASH RefSeq sketch does not exists and was not able to be downloaded. Aborting run ...
+No MASH RefSeq sketch file found at /home/zhizi/.micromamba-biom567/envs/biom567-core/lib/python3.10/site-packages/ectyper/Data/EnteroRef_GTDBSketch_20231003_V2.msh
+[2026-06-09T15:16:03Z] WARNING: ECTyper serotype failed; see log for details
+[2026-06-09T15:16:03Z] Running AMRFinderPlus database update
+Running: amrfinder -u
+Software directory: /home/zhizi/.micromamba-biom567/envs/biom567-core/bin/
+Software version: 4.2.7
+Running: /home/zhizi/.micromamba-biom567/envs/biom567-core/bin/amrfinder_update -d /home/zhizi/.micromamba-biom567/envs/biom567-core/share/amrfinderplus/data
+Looking up the published databases at https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/
+Looking for the target directory: /home/zhizi/.micromamba-biom567/envs/biom567-core/share/amrfinderplus/data/2026-05-15.1/
+Downloading AMRFinder database version 2026-05-15.1 into: /home/zhizi/.micromamba-biom567/envs/biom567-core/share/amrfinderplus/data/2026-05-15.1/
+Running: /home/zhizi/.micromamba-biom567/envs/biom567-core/bin/amrfinder_index /home/zhizi/.micromamba-biom567/envs/biom567-core/share/amrfinderplus/data/2026-05-15.1/
+Indexing
+amrfinder_index took 3 seconds to complete
+amrfinder_update took 37 seconds to complete
+Database directory: /home/zhizi/.micromamba-biom567/envs/biom567-core/share/amrfinderplus/data/2026-05-15.1
+Database version: 2026-05-15.1
+amrfinder took 37 seconds to complete
+[2026-06-09T15:16:40Z] Completed AMRFinderPlus database update
+Running: amrfinder -n '/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna' -O Escherichia --plus -o '/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/amr/amrfinderplus.tsv'
+Software directory: /home/zhizi/.micromamba-biom567/envs/biom567-core/bin/
+Software version: 4.2.7
+Database directory: /home/zhizi/.micromamba-biom567/envs/biom567-core/share/amrfinderplus/data/2026-05-15.1
+Database version: 2026-05-15.1
+AMRFinder translated nucleotide and mutation search
+Running tblastn
+Running blastn
+Running stxtyper
+*** ERROR ***
+Reading file '/tmp/stxtyper.scukkgdb.log'
+Cannot open '/tmp/stxtyper.scukkgdb.log'
+*** ERROR ***
+'/home/zhizi/.micromamba-biom567/envs/biom567-core/bin/stx/stxtyper'   -n '/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna'  -o /tmp/amrfinder.1IDF7S/stxtyper  --name ''  --amrfinder  -q   --threads 4 > /tmp/amrfinder.1IDF7S/log
+status = 256
+
+[2026-06-09T15:16:51Z] WARNING: AMRFinderPlus with organism option failed; retrying without organism option
+[2026-06-09T15:16:51Z] Running AMRFinderPlus no-organism retry
+Running: amrfinder -n '/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna' --plus -o '/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/amr/amrfinderplus.tsv'
+Software directory: /home/zhizi/.micromamba-biom567/envs/biom567-core/bin/
+Software version: 4.2.7
+Database directory: /home/zhizi/.micromamba-biom567/envs/biom567-core/share/amrfinderplus/data/2026-05-15.1
+Database version: 2026-05-15.1
+AMRFinder translated nucleotide search
+  - include -O ORGANISM, --organism ORGANISM option to add mutation searches and suppress common proteins
+Running tblastn
+Making report
+amrfinder took 9 seconds to complete
+[2026-06-09T15:17:00Z] Completed AMRFinderPlus no-organism retry
+[2026-06-09T15:17:00Z] Running Mash sketch assembly
+Sketching /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna...
+Writing to /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/species/mash/FFMG_545-05-21.msh...
+[2026-06-09T15:17:01Z] Completed Mash sketch assembly
+[2026-06-09T15:17:01Z] Running ABRicate setupdb
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/megares/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/megares/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/victors/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/victors/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/ecoli_vf/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/ecoli_vf/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/upec_expec_vf/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/upec_expec_vf/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/ncbi/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/ncbi/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/vfdb/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/vfdb/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/argannot/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/argannot/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/ecoh/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/ecoh/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/bacmet2/sequences
+Making prot BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/bacmet2/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/resfinder/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/resfinder/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/card/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/card/sequences
+Removing old BLAST indices for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/plasmidfinder/sequences
+Making nucl BLAST index for /home/zhizi/.micromamba-biom567/envs/biom567-core/db/plasmidfinder/sequences
+DATABASE	SEQUENCES	DBTYPE	DATE
+megares	6635	nucl	2026-Jun-9
+victors	4545	nucl	2026-Jun-9
+ecoli_vf	2701	nucl	2026-Jun-9
+upec_expec_vf	77	nucl	2026-Jun-9
+ncbi	8232	nucl	2026-Jun-9
+vfdb	4592	nucl	2026-Jun-9
+argannot	2224	nucl	2026-Jun-9
+ecoh	597	nucl	2026-Jun-9
+bacmet2	746	prot	2026-Jun-9
+resfinder	3206	nucl	2026-Jun-9
+card	6052	nucl	2026-Jun-9
+plasmidfinder	488	nucl	2026-Jun-9
+[2026-06-09T15:17:09Z] Completed ABRicate setupdb
+Using nucl database ncbi:  8232 sequences -  2026-Jun-9
+Processing: /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Found 13 genes in /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Tip: the abricate manual is at https://github.com/tseemann/abricate/blob/master/README.md
+Done.
+Using nucl database resfinder:  3206 sequences -  2026-Jun-9
+Processing: /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Found 11 genes in /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Tip: remember that abricate is unable to find AMR-mediated SNPs.
+Done.
+Using nucl database card:  6052 sequences -  2026-Jun-9
+Processing: /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Found 57 genes in /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Tip: the --fofn option allows you to feed in a big list of files to run on.
+Done.
+Using nucl database argannot:  2224 sequences -  2026-Jun-9
+Processing: /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Found 15 genes in /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Tip: it's important to realise abricate uses DNA matching, not AA.
+Done.
+Using nucl database vfdb:  4592 sequences -  2026-Jun-9
+Processing: /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Found 132 genes in /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Tip: abricate can also find virulence factors; use --list to see all supported databases.
+Done.
+Using nucl database ecoli_vf:  2701 sequences -  2026-Jun-9
+Processing: /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Found 212 genes in /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Tip: you can use the --summary option to combine reports in a presence/absence matrix.
+Done.
+Using nucl database plasmidfinder:  488 sequences -  2026-Jun-9
+Processing: /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Found 2 genes in /mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna
+Tip: the --fofn option allows you to feed in a big list of files to run on.
+Done.
+[2026-06-09T15:17:46Z] Core analysis complete

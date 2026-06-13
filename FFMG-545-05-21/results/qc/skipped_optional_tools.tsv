@@ -1,0 +1,4 @@
+tool	reason
+fastqc	not installed in current WSL2 environment
+multiqc	not installed in current WSL2 environment
+quast.py	not installed in current WSL2 environment

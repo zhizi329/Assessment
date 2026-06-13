@@ -1,0 +1,21 @@
+﻿
+# large raw sequencing data - do not upload to GitHub
+FFMG-545-05-21/data/raw/
+*.fastq.gz
+*.fq.gz
+
+# local environments and package caches
+FFMG-545-05-21/.micromamba/
+FFMG-545-05-21/pkgs/
+FFMG-545-05-21/tools/micromamba/
+FFMG-545-05-21/tools/micromamba_latest.tar.bz2
+.micromamba/
+pkgs/
+.conda/
+.mamba/
+
+# Python/system files
+__pycache__/
+*.pyc
+.env
+.DS_Store

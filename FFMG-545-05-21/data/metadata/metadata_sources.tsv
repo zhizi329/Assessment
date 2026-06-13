@@ -1,0 +1,12 @@
+retrieved_utc	2026-06-09T13:06:37Z
+strain	FFMG-545-05-21
+study_accession	PRJEB71714
+run_accession	ERR12409481
+analysis_accession	ERZ22166474
+run_metadata_url	https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&query=run_accession%3D%22ERR12409481%22&fields=run_accession,experiment_accession,sample_accession,secondary_sample_accession,sample_alias,sample_title,strain,study_accession,secondary_study_accession,scientific_name,instrument_platform,instrument_model,library_layout,library_strategy,library_source,library_selection,read_count,base_count,fastq_ftp,submitted_ftp,collection_date,country,host,isolation_source,first_public&format=tsv
+analysis_metadata_url	https://www.ebi.ac.uk/ena/portal/api/search?result=analysis&query=analysis_accession%3D%22ERZ22166474%22&fields=analysis_accession,analysis_alias,analysis_title,analysis_type,assembly_type,assembly_software,pipeline_name,pipeline_version,run_accession,sample_accession,secondary_sample_accession,sample_alias,sample_title,strain,study_accession,scientific_name,first_public,analysis_description,submitted_ftp&format=tsv
+study_metadata_url	https://www.ebi.ac.uk/ena/portal/api/search?result=read_study&query=study_accession%3D%22PRJEB71714%22%20AND%20run_accession%3D%22ERR12409481%22&fields=study_accession,secondary_study_accession,study_title,center_name,first_public,study_alias,description&format=tsv
+ena_project_url	https://www.ebi.ac.uk/ena/browser/view/PRJEB71714
+ena_run_url	https://www.ebi.ac.uk/ena/browser/view/ERR12409481
+ena_analysis_url	https://www.ebi.ac.uk/ena/browser/view/ERZ22166474
+ncbi_sra_project_search	https://www.ncbi.nlm.nih.gov/sra/?term=PRJEB71714

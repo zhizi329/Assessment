@@ -1,0 +1,4 @@
+#FILE	SEQUENCE	START	END	STRAND	GENE	COVERAGE	COVERAGE_MAP	GAPS	%COVERAGE	%IDENTITY	DATABASE	ACCESSION	PRODUCT	RESISTANCE
+/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna	FFMG_545-05-21.1:14	24966	26132	-	wzy-O16	1-1167/1167	===============	0/0	100.00	100.00	ecoh	AB811601.1	O antigen polyermase O16	
+/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna	FFMG_545-05-21.1:14	27243	28490	-	wzx-O16	1-1248/1248	===============	0/0	100.00	100.00	ecoh	AB811601.1	O antigen flippase O16	
+/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna	FFMG_545-05-21.1:2	75168	76478	+	fliC-H5	1-1311/1311	===============	0/0	100.00	99.16	ecoh	AY249990.1	flagellin H5	

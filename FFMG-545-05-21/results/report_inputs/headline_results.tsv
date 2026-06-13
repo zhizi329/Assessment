@@ -1,0 +1,11 @@
+category	result	evidence_file	note
+metadata	ERR12409481 / ERZ22166474 / PRJEB71714	data/metadata/ena_read_run_ERR12409481.tsv	2021 Tanzania human urine E. coli isolate
+read_qc	1,703,876 read pairs; ~495.3 Mb total bases	results/qc/seqkit_stats.tsv	FastQC and MultiQC completed
+assembly_qc	5.276 Mb, 136 contigs >=500 bp, N50 172,016 bp, GC 50.62%	results/assembly/quast_public_assembly/report.tsv	QUAST run via /tmp due path-space limitation
+mlst	ST131, ecoli_achtman_4	results/typing/mlst.tsv	Alleles adk53 fumC40 gyrB47 icd13 mdh36 purA28 recA29
+phylogroup	B2 by ClermonTyping	results/typing/clermontyping_tmp_run/FFMG_545_05_21_phylogroups.txt	Ran via /tmp no-space path
+serotype_screen	O16:H5 supported by ecoh hits	results/typing/abricate/ecoh.tsv	wzy-O16, wzx-O16, fliC-H5
+amr	blaCTX-M-27, blaTEM-1B, tet(A), sul1/sul2, dfrA17, mph(A), aminoglycoside genes	results/amr/abricate/resfinder.tsv	Acquired AMR genes detected at high coverage/identity
+amr_amrfinder	AMRFinderPlus organism-specific search completed	results/amr/amrfinderplus.tsv	Includes acquired genes and point/disruption calls such as gyrA_S83L, parE_I529L, uhpT_E350Q, ptsI_V25I, cirA_Y98Ter
+virulence	fimH, pap genes, cnf1, hlyA, sat, senB, fyuA/irp/ybt, iuc/iutA, chu, kps hits	results/virulence/abricate/ecoli_vf.tsv	Supports ExPEC/UPEC-like profile, interpret conservatively
+plasmid	IncFIB(AP001918)_1 and Col156_1 replicons	results/plasmids/abricate/plasmidfinder.tsv	Plasmid structure not resolved by short reads

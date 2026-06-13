@@ -1,0 +1,4 @@
+Sample	seqkit_seqkit-num_seqs	seqkit_seqkit-sum_len	seqkit_seqkit-avg_len	seqkit_seqkit-GC_pct	seqkit_seqkit-Q30_pct	seqkit_seqkit-AvgQual	seqkit_seqkit-N50	fastqc-percent_duplicates	fastqc-percent_gc	fastqc-avg_sequence_length	fastqc-median_sequence_length	fastqc-percent_fails	fastqc-total_sequences
+Biom567	DNA	0.000157	278.0	0.0	0.0	0.0	0.0						
+ERR12409481_1								8.940068970887978	49.0	145.5951929600511	151	0.0	1.703876
+ERR12409481_2								9.892952584572342	50.0	145.2916943486498	151	0.0	1.703876

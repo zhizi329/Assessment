@@ -1,0 +1,12 @@
+tool	version
+fastqc	FastQC v0.12.1
+multiqc	multiqc, version 1.35
+quast.py	WARNING: Python locale settings can't be changed
+mlst	mlst 2.33.1
+abricate	abricate 1.4.0
+amrfinder	4.2.7
+seqkit	seqkit v2.13.0
+ectyper	ectyper 2.0.0 running database version 1.0
+mash	2.3
+makeblastdb	makeblastdb: 2.16.0+
+blastn	blastn: 2.16.0+

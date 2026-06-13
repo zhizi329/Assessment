@@ -1,0 +1,4 @@
+accession	url	local_path
+ERR12409481_R1	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR124/081/ERR12409481/ERR12409481_1.fastq.gz	/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/raw/ERR12409481_1.fastq.gz
+ERR12409481_R2	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR124/081/ERR12409481/ERR12409481_2.fastq.gz	/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/raw/ERR12409481_2.fastq.gz
+ERZ22166474	https://ftp.sra.ebi.ac.uk/vol1/analysis/ERZ221/ERZ22166474/FFMG_545-05-21.1.fna.gz	/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna.gz

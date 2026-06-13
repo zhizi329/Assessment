@@ -1,0 +1,23 @@
+Assembly	FFMG_545-05-21.1
+# contigs (>= 0 bp)	157
+# contigs (>= 1000 bp)	118
+# contigs (>= 5000 bp)	77
+# contigs (>= 10000 bp)	58
+# contigs (>= 25000 bp)	36
+# contigs (>= 50000 bp)	27
+Total length (>= 0 bp)	5283258
+Total length (>= 1000 bp)	5262370
+Total length (>= 5000 bp)	5158139
+Total length (>= 10000 bp)	5021329
+Total length (>= 25000 bp)	4694101
+Total length (>= 50000 bp)	4413059
+# contigs	136
+Largest contig	368100
+Total length	5276089
+GC (%)	50.62
+N50	172016
+N90	19845
+auN	175230.2
+L50	11
+L90	39
+# N's per 100 kbp	0.00
