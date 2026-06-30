@@ -1,0 +1,8 @@
+name: biom567-ectyper
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - ectyper=2.0.0
+  - mash=2.3
+  - blast=2.16.0

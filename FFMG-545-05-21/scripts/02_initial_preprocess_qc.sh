@@ -124,16 +124,4 @@ else
   printf 'quast.py\tnot installed in current WSL2 environment\n' >> "${SKIPPED}"
 fi
 
-{
-  printf '# Initial preprocessing summary\n\n'
-  printf -- '- Project directory: `%s`\n' "${PROJECT_DIR}"
-  printf -- '- Raw reads checked: `%s`, `%s`\n' "${R1}" "${R2}"
-  printf -- '- Public assembly checked: `%s`\n' "${ASSEMBLY_GZ}"
-  printf -- '- Gzip integrity: see `results/qc/gzip_integrity.tsv`\n'
-  printf -- '- FASTQ basic statistics: see `results/qc/fastq_basic_stats.tsv`\n'
-  printf -- '- Assembly basic statistics: see `results/assembly/assembly_basic_stats.tsv`\n'
-  printf -- '- Software availability snapshot: see `results/qc/software_versions_initial.tsv`\n'
-  printf -- '- Optional tools skipped or run: see `results/qc/skipped_optional_tools.tsv`\n'
-} > "${QC_DIR}/initial_preprocessing_summary.md"
-
 log "Initial preprocessing complete"

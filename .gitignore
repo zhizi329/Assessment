@@ -1,6 +1,7 @@
-﻿
-# large raw sequencing data - do not upload to GitHub
+# large raw/input sequencing data - do not upload to GitHub
 FFMG-545-05-21/data/raw/
+FFMG-545-05-21/data/assembly/
+FFMG-545-05-21/data/reference_species/
 *.fastq.gz
 *.fq.gz
 
@@ -19,3 +20,43 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
+
+# Draft writing, local logs, and old script backups are kept locally only.
+FFMG-545-05-21/report/
+FFMG-545-05-21/logs/
+FFMG-545-05-21/backups/
+FFMG-545-05-21/figures/
+FFMG-545-05-21/PROJECT_GUIDE.md
+FFMG-545-05-21/**/*.md
+
+# Redundant environment snapshots; the concise environment specifications are tracked.
+FFMG-545-05-21/envs/*.conda-list.tsv
+FFMG-545-05-21/envs/*.export.yml
+
+# Bulky or transient generated outputs. Keep compact text result tables instead.
+FFMG-545-05-21/results/**/*.html
+FFMG-545-05-21/results/**/*.pdf
+FFMG-545-05-21/results/**/*.tex
+FFMG-545-05-21/results/**/*.zip
+FFMG-545-05-21/results/**/*.parquet
+FFMG-545-05-21/results/**/*.msh
+FFMG-545-05-21/results/**/*.log
+FFMG-545-05-21/results/**/tmp*/
+FFMG-545-05-21/results/**/db/
+FFMG-545-05-21/results/**/assembly.fna
+
+# Redundant, transient, or workflow-status outputs.
+FFMG-545-05-21/results/core_analysis_failures.tsv
+FFMG-545-05-21/results/core_analysis_status.tsv
+FFMG-545-05-21/results/qc/skipped_optional_tools.tsv
+FFMG-545-05-21/results/qc/software_versions_initial.tsv
+FFMG-545-05-21/results/qc/multiqc/multiqc_data/*
+!FFMG-545-05-21/results/qc/multiqc/multiqc_data/multiqc_fastqc.txt
+FFMG-545-05-21/results/assembly/quast_public_assembly/report.txt
+FFMG-545-05-21/results/assembly/quast_public_assembly/transposed_report.*
+FFMG-545-05-21/results/species/mash/
+FFMG-545-05-21/results/typing/clermontyping_tmp_run/
+FFMG-545-05-21/results/amr/amrfinderplus_organism_Escherichia.tsv
+FFMG-545-05-21/results/report_inputs/claim_evidence_matrix.tsv
+
+!FFMG-545-05-21/results/typing/ectyper_local/local_species_panel.msh.txt

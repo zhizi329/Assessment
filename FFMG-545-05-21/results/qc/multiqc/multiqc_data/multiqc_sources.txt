@@ -1,4 +1,0 @@
-Module	Section	Sample Name	Source
-SeqKit	stats	Biom567	/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/qc/seqkit_stats.tsv
-FastQC	all_sections	ERR12409481_1	/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/qc/fastqc/ERR12409481_1_fastqc.zip
-FastQC	all_sections	ERR12409481_2	/mnt/c/Users/0329z/Documents/Biom567 Assessment/FFMG-545-05-21/results/qc/fastqc/ERR12409481_2_fastqc.zip

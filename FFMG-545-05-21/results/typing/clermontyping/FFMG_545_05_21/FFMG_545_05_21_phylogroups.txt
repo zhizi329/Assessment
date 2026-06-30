@@ -1,1 +1,1 @@
-assembly.fna				NA	assembly.fna__mash_screen.tab
+assembly.fna	['trpA', 'trpBA', 'chuA', 'yjaA', 'TspE4.C2', 'trpAgpC']	['-', '+', '+', '+']	['trpAgpC']	B2	B2

@@ -1,0 +1,6 @@
+reference	path	query_bases	reference_bases	k	sketch_size	query_sketch_hashes	reference_sketch_hashes	shared_hashes	jaccard	mash_like_distance
+E_coli_K12_MG1655	FFMG-545-05-21/data/reference_species/GCF_000005845.2_ASM584v2_E_coli_K12_MG1655_genomic.fna.gz	5283258	4641652	21	100000	100000	100000	48167	0.31723670	0.03478553
+Shigella_flexneri_2a_301	FFMG-545-05-21/data/reference_species/GCF_000006925.2_ASM692v2_Shigella_flexneri_2a_301_genomic.fna.gz	5283258	4828820	21	100000	100000	100000	44055	0.28250345	0.03903483
+Escherichia_fergusonii_ATCC35469	FFMG-545-05-21/data/reference_species/GCF_000026225.1_ASM2622v1_Escherichia_fergusonii_ATCC35469_genomic.fna.gz	5283258	4643861	21	100000	100000	100000	20676	0.11529968	0.07505698
+Salmonella_enterica_LT2	FFMG-545-05-21/data/reference_species/GCF_000006945.2_ASM694v2_Salmonella_enterica_LT2_genomic.fna.gz	5283258	4951383	21	100000	100000	100000	2901	0.01471849	0.16857689
+Klebsiella_pneumoniae_MGH78578	FFMG-545-05-21/data/reference_species/GCF_000016305.1_ASM1630v1_Klebsiella_pneumoniae_MGH78578_genomic.fna.gz	5283258	5694894	21	100000	100000	100000	2063	0.01042251	0.18480995

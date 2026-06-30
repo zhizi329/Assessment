@@ -1,2 +1,0 @@
-Sample	Format	Type	# Seqs	Total Length	Min Length	Avg Length	Q1 Length	Median Length	Q3 Length	Max Length	Gaps	N50	N50 Count	Q20%	Q30%	Avg Quality	GC%	# N Bases
-Biom567	Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna	FASTA	DNA	0.000157	5283258.0	278.0	368100.0	1010.0	4780.0	33651.3	19702.0	0.0	172016.0	11.0	0.0	0.0	0.0	5.061999999999999e-05
