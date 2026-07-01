@@ -7,4 +7,4 @@ Files for the analysis of `FFMG-545-05-21`.
 - `data/metadata/`: sample metadata
 - `results/`: selected analysis outputs
 
-Raw sequence data, logs, temporary files and report drafts are not included.
+Raw sequence data, logs, temporary files are not included.
