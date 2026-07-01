@@ -1,0 +1,5 @@
+FFMG-545-05-21/data/reference_species/GCF_000005845.2_ASM584v2_E_coli_K12_MG1655_genomic.fna.gz	refseq	local	s__Escherichia coli
+FFMG-545-05-21/data/reference_species/GCF_000006925.2_ASM692v2_Shigella_flexneri_2a_301_genomic.fna.gz	refseq	local	s__Shigella flexneri
+FFMG-545-05-21/data/reference_species/GCF_000026225.1_ASM2622v1_Escherichia_fergusonii_ATCC35469_genomic.fna.gz	refseq	local	s__Escherichia fergusonii
+FFMG-545-05-21/data/reference_species/GCF_000006945.2_ASM694v2_Salmonella_enterica_LT2_genomic.fna.gz	refseq	local	s__Salmonella enterica
+FFMG-545-05-21/data/reference_species/GCF_000016305.1_ASM1630v1_Klebsiella_pneumoniae_MGH78578_genomic.fna.gz	refseq	local	s__Klebsiella pneumoniae

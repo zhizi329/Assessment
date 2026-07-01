@@ -1,2 +1,0 @@
-Sample	file	format	type	num_seqs	sum_len	min_len	avg_len	max_len	Q1	Q2	Q3	sum_gap	N50	N50_num	Q20_pct	Q30_pct	AvgQual	GC_pct	sum_n
-Biom567	/mnt/c/Users/0329z/Documents/Biom567	Assessment/FFMG-545-05-21/data/assembly/FFMG_545-05-21.1.fna	FASTA	DNA	157.0	5283258.0	278.0	33651.3	368100.0	1010.0	4780.0	19702.0	0.0	172016.0	11.0	0.0	0.0	0.0	50.62

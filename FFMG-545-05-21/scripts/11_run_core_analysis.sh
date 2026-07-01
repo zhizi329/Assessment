@@ -129,8 +129,9 @@ if has_tool clermonTyping.sh; then
   tmp_clermont="$(mktemp -d /tmp/biom567_clermont_ffmg_545_05_21_XXXXXX)"
   cp "${ASSEMBLY}" "${tmp_clermont}/assembly.fna"
   if (cd "${tmp_clermont}" && run_env clermonTyping.sh --fasta "${tmp_clermont}/assembly.fna" --name FFMG_545_05_21 --minimal) >> "${LOG_DIR}/11_run_core_analysis.log" 2>&1; then
-    mkdir -p "${TYPING_DIR}/clermontyping_tmp_run"
-    cp -a "${tmp_clermont}/FFMG_545_05_21/." "${TYPING_DIR}/clermontyping_tmp_run/"
+    clermont_out="${TYPING_DIR}/clermontyping/FFMG_545_05_21"
+    mkdir -p "${clermont_out}"
+    cp "${tmp_clermont}/FFMG_545_05_21/FFMG_545_05_21_phylogroups.txt" "${clermont_out}/"
     log "Completed ClermonTyping"
   else
     log "WARNING: ClermonTyping failed; see log for details"
@@ -144,7 +145,6 @@ if has_tool amrfinder; then
   tmp_amr="$(mktemp -d /tmp/biom567_amrfinder_ffmg_545_05_21_XXXXXX)"
   cp "${ASSEMBLY}" "${tmp_amr}/assembly.fna"
   if run_env amrfinder -n "${tmp_amr}/assembly.fna" -O Escherichia --plus -o "${tmp_amr}/amrfinderplus_organism.tsv" >> "${LOG_DIR}/11_run_core_analysis.log" 2>&1; then
-    cp "${tmp_amr}/amrfinderplus_organism.tsv" "${AMR_DIR}/amrfinderplus_organism_Escherichia.tsv"
     cp "${tmp_amr}/amrfinderplus_organism.tsv" "${AMR_DIR}/amrfinderplus.tsv"
     log "Completed AMRFinderPlus with Escherichia organism option"
   else
@@ -187,18 +187,5 @@ if has_tool abricate; then
     run_env abricate --summary "${abricate_files[@]}" > "${PROJECT_DIR}/results/abricate_summary.tsv" 2>> "${LOG_DIR}/11_run_core_analysis.log" || true
   fi
 fi
-
-{
-  printf '# Core analysis summary\n\n'
-  printf -- '- Inputs: `%s`, `%s`, `%s`\n' "${R1}" "${R2}" "${ASSEMBLY}"
-  printf -- '- QC outputs: `%s`\n' "${QC_DIR}"
-  printf -- '- Assembly outputs: `%s`\n' "${ASSEMBLY_DIR}"
-  printf -- '- Typing outputs: `%s`\n' "${TYPING_DIR}"
-  printf -- '- AMR outputs: `%s`\n' "${AMR_DIR}"
-  printf -- '- Virulence outputs: `%s`\n' "${VIR_DIR}"
-  printf -- '- Plasmid outputs: `%s`\n' "${PLASMID_DIR}"
-  printf -- '- Tool versions: `results/software_versions_core.tsv`\n'
-  printf -- '- Failures/warnings: `results/core_analysis_failures.tsv` and `logs/11_run_core_analysis.log`\n'
-} > "${PROJECT_DIR}/results/core_analysis_summary.md"
 
 log "Core analysis complete"
